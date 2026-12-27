@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Temporary files
+*.log
+**/.ipynb_checkpoints/
+app/ev_dashboard_app.py
+app/ev_dashboard_app_v2.py
+
+data/VED_DynamicData_Part1/
+
+
+data/VED_DynamicData_Part1/
+
